@@ -455,8 +455,8 @@
       "output_file": "geolocation-not-cn.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.json",
       "source_json": "source-json/geolocation-not-cn.json",
-      "bytes": 166844,
-      "sha256": "5ca4bde307e2b11b9900877546ec7e54720fd1686a3dadd6b30a405b52436e08",
+      "bytes": 166900,
+      "sha256": "0bce76e1c147984f3cf04fb739b5c38cb1a8eba664deccf57c68b4122ecd0595",
       "warnings": []
     },
     {
@@ -644,8 +644,8 @@
       "output_file": "porn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-porn.json",
       "source_json": "source-json/porn_domain.json",
-      "bytes": 43410,
-      "sha256": "417734b4bbc7af6ec293ba24d783b18a85bbafcbbb52dfbaf165025eefcb802d",
+      "bytes": 43411,
+      "sha256": "6b9e1699a04f806afb4d2ad40b5ccc7176619682ff080bb95aab371b1c6cb1b4",
       "warnings": []
     },
     {
