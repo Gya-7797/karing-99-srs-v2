@@ -1,7 +1,7 @@
 {
   "version": 1,
   "count": 99,
-  "generated_at_utc": "2026-12-06T13:29:10Z",
+  "generated_at_utc": "2026-12-07T15:18:39Z",
   "rules": [
     {
       "name": "115_domain",
@@ -718,8 +718,8 @@
       "output_file": "porn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-porn.json",
       "source_json": "source-json/porn_domain.json",
-      "bytes": 43411,
-      "sha256": "6b9e1699a04f806afb4d2ad40b5ccc7176619682ff080bb95aab371b1c6cb1b4",
+      "bytes": 43410,
+      "sha256": "0fa209898d2f551b0d58d2ff1dc9f13f2e051ca532adbb5cb2f3c91559c9d3b1",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/porn_domain.srs"
     },
