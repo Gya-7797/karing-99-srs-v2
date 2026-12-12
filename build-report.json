@@ -176,8 +176,8 @@
       "output_file": "ai-not-cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-!cn.json",
       "source_json": "source-json/ai-not-cn_domain.json",
-      "bytes": 2277,
-      "sha256": "eb8dc5bb70c9acda86a39f7838fec926713310969392b3cc7032a6bcab51705c",
+      "bytes": 2340,
+      "sha256": "f8efa4b33f1ce8c0359796db48d7b18c4a28fb69d766ccee41af9dd5e5cdae98",
       "warnings": []
     },
     {
@@ -329,8 +329,8 @@
       "output_file": "cn_ip.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geoip/cn.json",
       "source_json": "source-json/cn_ip.json",
-      "bytes": 20107,
-      "sha256": "1935fea4b8709214f498dcced1f63fc991558ce244f4e4c473dab40982435e2f",
+      "bytes": 20123,
+      "sha256": "62dfb864bc2614f89266d363dd71affb14edd7969b587fb778b5ee04cab38bd2",
       "warnings": []
     },
     {
@@ -447,7 +447,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-games%40cn.json",
       "source_json": "source-json/game_cn_domain.json",
       "bytes": 584,
-      "sha256": "8e31db135ff579e6859d9373320a86c725da8860f7d3dc1737754eee6597e53e",
+      "sha256": "8300c5712c371124e225a83629f6f2bdd5a31e0e5ed24ea5f8937609866c9496",
       "warnings": []
     },
     {
@@ -644,8 +644,8 @@
       "output_file": "porn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-porn.json",
       "source_json": "source-json/porn_domain.json",
-      "bytes": 43410,
-      "sha256": "0fa209898d2f551b0d58d2ff1dc9f13f2e051ca532adbb5cb2f3c91559c9d3b1",
+      "bytes": 43409,
+      "sha256": "ad5c731bd6a9f6fc26cbdc67e5a4473ded8ca55413112e589d37b30b67239fa4",
       "warnings": []
     },
     {
