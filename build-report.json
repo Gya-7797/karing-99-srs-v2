@@ -176,8 +176,8 @@
       "output_file": "ai-not-cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-!cn.json",
       "source_json": "source-json/ai-not-cn_domain.json",
-      "bytes": 2340,
-      "sha256": "f8efa4b33f1ce8c0359796db48d7b18c4a28fb69d766ccee41af9dd5e5cdae98",
+      "bytes": 2336,
+      "sha256": "7e16b49a05936243256b74b7bad9697834a023473c39596a0066720d7c83f915",
       "warnings": []
     },
     {
@@ -212,8 +212,8 @@
       "output_file": "aliyun_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/aliyun.json",
       "source_json": "source-json/aliyun_domain.json",
-      "bytes": 794,
-      "sha256": "eea30bf14a1d1970102016ab59ecc98ad2c121e0afd1a918631186f83f1afcc0",
+      "bytes": 815,
+      "sha256": "65f7591203ce927fba8085c4ed916f53340f4ad1df8c6ebfa8c2e9a507b589e2",
       "warnings": []
     },
     {
@@ -455,8 +455,8 @@
       "output_file": "geolocation-not-cn.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.json",
       "source_json": "source-json/geolocation-not-cn.json",
-      "bytes": 166963,
-      "sha256": "aecbe6803929170bfa5f388ee24dbea0c49851343354ce349b66362b4c697fe4",
+      "bytes": 166934,
+      "sha256": "bb8a58069ec68dede7a25e93bc2ff1ebc86fd965fb76e4daa9bd8b16a196aa00",
       "warnings": []
     },
     {
@@ -645,7 +645,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-porn.json",
       "source_json": "source-json/porn_domain.json",
       "bytes": 43410,
-      "sha256": "0fa209898d2f551b0d58d2ff1dc9f13f2e051ca532adbb5cb2f3c91559c9d3b1",
+      "sha256": "417734b4bbc7af6ec293ba24d783b18a85bbafcbbb52dfbaf165025eefcb802d",
       "warnings": []
     },
     {
@@ -887,8 +887,8 @@
       "output_file": "youtube_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/youtube.json",
       "source_json": "source-json/youtube_domain.json",
-      "bytes": 1144,
-      "sha256": "b1391683af72c6e3f730e1192eaf08e89c46b6e8f4edcb3432eb2e372312a8d8",
+      "bytes": 1167,
+      "sha256": "4f17c1d205f036bb63e5a8b201c8c014ad1b43446aceb4098afaf0aac5aedcd6",
       "warnings": []
     }
   ],
