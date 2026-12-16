@@ -176,8 +176,8 @@
       "output_file": "ai-not-cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-!cn.json",
       "source_json": "source-json/ai-not-cn_domain.json",
-      "bytes": 2336,
-      "sha256": "7e16b49a05936243256b74b7bad9697834a023473c39596a0066720d7c83f915",
+      "bytes": 2362,
+      "sha256": "a5812542d3ce7aab1e0825a943dbe7142432fbfc1ebc38f954c1296c2e428919",
       "warnings": []
     },
     {
@@ -185,8 +185,8 @@
       "output_file": "ai_cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-cn.json",
       "source_json": "source-json/ai_cn_domain.json",
-      "bytes": 1109,
-      "sha256": "a4765b011337619d72a6ef8231f500155b8d1a0a4608969d34a44df4fd063c76",
+      "bytes": 1125,
+      "sha256": "97451bc966567a83ceb0ec8e6ed79c0b9edc6ad0734f0447804d16514a620f84",
       "warnings": []
     },
     {
@@ -455,8 +455,8 @@
       "output_file": "geolocation-not-cn.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.json",
       "source_json": "source-json/geolocation-not-cn.json",
-      "bytes": 166934,
-      "sha256": "bb8a58069ec68dede7a25e93bc2ff1ebc86fd965fb76e4daa9bd8b16a196aa00",
+      "bytes": 167026,
+      "sha256": "0654bb806be1a63302c0ff9ef20a972877eaa74803eb44edab5c3da6a731fd89",
       "warnings": []
     },
     {
@@ -500,8 +500,8 @@
       "output_file": "google_domain.srs",
       "source_url": "https://raw.githubusercontent.com/Lanlan13-14/Rules/refs/heads/main/rules/Domain/google.yaml",
       "source_json": "source-json/google_domain.json",
-      "bytes": 8091,
-      "sha256": "d856a6972d51732ca5296751c541f461107d03e47f91ad2d169e2e46ff15378c",
+      "bytes": 8111,
+      "sha256": "5c7bfad8adc6aa59305dc2647088f746b8529659ab44f9b3a9c2f78bedb21d95",
       "warnings": []
     },
     {
@@ -626,8 +626,8 @@
       "output_file": "openai_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/openai.json",
       "source_json": "source-json/openai_domain.json",
-      "bytes": 505,
-      "sha256": "95cd94a538412ec3a0577eeed167388d22ecabf6cc849149cbcace1261f50189",
+      "bytes": 514,
+      "sha256": "51f3e92ae2d67b32701ed522cebcaa71fd0a13e1ee653796fa204ffd29b6af0a",
       "warnings": []
     },
     {
@@ -644,8 +644,8 @@
       "output_file": "porn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-porn.json",
       "source_json": "source-json/porn_domain.json",
-      "bytes": 43410,
-      "sha256": "417734b4bbc7af6ec293ba24d783b18a85bbafcbbb52dfbaf165025eefcb802d",
+      "bytes": 43408,
+      "sha256": "d187ee2e25895754866ca3f297b671a43f798a55e00a6c85dde063be7b7c57df",
       "warnings": []
     },
     {
