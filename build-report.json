@@ -329,8 +329,8 @@
       "output_file": "cn_ip.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geoip/cn.json",
       "source_json": "source-json/cn_ip.json",
-      "bytes": 20123,
-      "sha256": "62dfb864bc2614f89266d363dd71affb14edd7969b587fb778b5ee04cab38bd2",
+      "bytes": 20086,
+      "sha256": "092dba7d7bfe49f11b06af2b48a87e6ff3ffd5eef255f3cd12af1bbdc99646ae",
       "warnings": []
     },
     {
@@ -419,8 +419,8 @@
       "output_file": "facebook_ip.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geoip/facebook.json",
       "source_json": "source-json/facebook_ip.json",
-      "bytes": 530,
-      "sha256": "b6af154f83206e95f3b770bd220de7d635c471bb7bb50bdd01f1040ea7263b81",
+      "bytes": 535,
+      "sha256": "c2aa28df59aeb23c6992dc88827eaff899d16f2ed4ed288cab4d321bb048c142",
       "warnings": []
     },
     {
@@ -455,8 +455,8 @@
       "output_file": "geolocation-not-cn.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.json",
       "source_json": "source-json/geolocation-not-cn.json",
-      "bytes": 167026,
-      "sha256": "0654bb806be1a63302c0ff9ef20a972877eaa74803eb44edab5c3da6a731fd89",
+      "bytes": 166987,
+      "sha256": "cc369131657d0a8d51a9d1aae7a902e374d32dc6c63ac1524b7b2ce72755327c",
       "warnings": []
     },
     {
@@ -509,8 +509,8 @@
       "output_file": "google_ip.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geoip/google.json",
       "source_json": "source-json/google_ip.json",
-      "bytes": 7628,
-      "sha256": "94443914f494f8b7d33c5c614cdb6a256e82c648f541a7361184084096afaaee",
+      "bytes": 7631,
+      "sha256": "6a75b1733d6482f92781cec34d0fa2d4625120c795845aa1ac6851a988a85f9b",
       "warnings": []
     },
     {
@@ -644,8 +644,8 @@
       "output_file": "porn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-porn.json",
       "source_json": "source-json/porn_domain.json",
-      "bytes": 43408,
-      "sha256": "d187ee2e25895754866ca3f297b671a43f798a55e00a6c85dde063be7b7c57df",
+      "bytes": 43411,
+      "sha256": "6b9e1699a04f806afb4d2ad40b5ccc7176619682ff080bb95aab371b1c6cb1b4",
       "warnings": []
     },
     {
