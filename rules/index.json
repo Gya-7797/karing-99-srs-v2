@@ -1,7 +1,7 @@
 {
   "version": 1,
   "count": 99,
-  "generated_at_utc": "2026-12-19T10:01:31Z",
+  "generated_at_utc": "2026-12-20T10:07:22Z",
   "rules": [
     {
       "name": "115_domain",
@@ -198,8 +198,8 @@
       "output_file": "ai-not-cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-!cn.json",
       "source_json": "source-json/ai-not-cn_domain.json",
-      "bytes": 2362,
-      "sha256": "a5812542d3ce7aab1e0825a943dbe7142432fbfc1ebc38f954c1296c2e428919",
+      "bytes": 2405,
+      "sha256": "a81bd4b16b87900a5ee87246fe3e9250458e553d36228dee03c233bc1f228176",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/ai-not-cn_domain.srs"
     },
@@ -508,8 +508,8 @@
       "output_file": "geolocation-not-cn.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.json",
       "source_json": "source-json/geolocation-not-cn.json",
-      "bytes": 162806,
-      "sha256": "0fc2c0cc2402ea98b1d32b94a69a9ef387dd3013b6f434a6fab06f559a5b64d9",
+      "bytes": 162765,
+      "sha256": "bbe650276fea33c4db00def583ea0e4576735b0ce139acda37c5a649cbbdb718",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/geolocation-not-cn.srs"
     },
@@ -719,7 +719,7 @@
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-porn.json",
       "source_json": "source-json/porn_domain.json",
       "bytes": 43410,
-      "sha256": "f9ed3c5e33985a53db6ab6ba3199dec6a8b7d9931159ef4d78b0282bba80acb0",
+      "sha256": "0fa209898d2f551b0d58d2ff1dc9f13f2e051ca532adbb5cb2f3c91559c9d3b1",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/porn_domain.srs"
     },
