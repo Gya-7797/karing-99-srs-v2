@@ -1,7 +1,7 @@
 {
   "version": 1,
   "count": 99,
-  "generated_at_utc": "2026-12-20T10:07:22Z",
+  "generated_at_utc": "2026-12-21T11:47:53Z",
   "rules": [
     {
       "name": "115_domain",
@@ -198,8 +198,8 @@
       "output_file": "ai-not-cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-!cn.json",
       "source_json": "source-json/ai-not-cn_domain.json",
-      "bytes": 2405,
-      "sha256": "a81bd4b16b87900a5ee87246fe3e9250458e553d36228dee03c233bc1f228176",
+      "bytes": 2412,
+      "sha256": "01cbb9aec74185039f5da0316d0614183c0fc56b9809aff72e6db003688ddd87",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/ai-not-cn_domain.srs"
     },
@@ -208,8 +208,8 @@
       "output_file": "ai_cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-cn.json",
       "source_json": "source-json/ai_cn_domain.json",
-      "bytes": 1125,
-      "sha256": "97451bc966567a83ceb0ec8e6ed79c0b9edc6ad0734f0447804d16514a620f84",
+      "bytes": 1174,
+      "sha256": "5626108b96a1a9e164ad79a2bc201c13efe8af137f05f59664293f280add9f71",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/ai_cn_domain.srs"
     },
@@ -508,8 +508,8 @@
       "output_file": "geolocation-not-cn.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.json",
       "source_json": "source-json/geolocation-not-cn.json",
-      "bytes": 162765,
-      "sha256": "bbe650276fea33c4db00def583ea0e4576735b0ce139acda37c5a649cbbdb718",
+      "bytes": 162931,
+      "sha256": "cff0dae1642c4a52416a8a6b572e0acbb8f83f052fe1443c0fb273a45508ec04",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/geolocation-not-cn.srs"
     },
