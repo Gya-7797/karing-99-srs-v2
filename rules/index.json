@@ -1,7 +1,7 @@
 {
   "version": 1,
   "count": 99,
-  "generated_at_utc": "2026-12-24T11:28:18Z",
+  "generated_at_utc": "2026-12-25T11:30:41Z",
   "rules": [
     {
       "name": "115_domain",
@@ -38,8 +38,8 @@
       "output_file": "binance_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/binance.json",
       "source_json": "source-json/binance_domain.json",
-      "bytes": 488,
-      "sha256": "d035848569ea9f9b226a5adb2630b6006ef4c7225e696ad235916a44d03b9977",
+      "bytes": 503,
+      "sha256": "dfb767891237136ad352ffb4fb8a9d27edf0fdd4cfc264c15f20c802c64b33a9",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/binance_domain.srs"
     },
@@ -198,8 +198,8 @@
       "output_file": "ai-not-cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-!cn.json",
       "source_json": "source-json/ai-not-cn_domain.json",
-      "bytes": 2412,
-      "sha256": "01cbb9aec74185039f5da0316d0614183c0fc56b9809aff72e6db003688ddd87",
+      "bytes": 2441,
+      "sha256": "d7ab295bc3428ef196d9fd9dd0e2b57c677253c88cc417975bae4e7c082ecfe7",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/ai-not-cn_domain.srs"
     },
@@ -358,8 +358,8 @@
       "output_file": "cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/cn.json",
       "source_json": "source-json/cn_domain.json",
-      "bytes": 428912,
-      "sha256": "39fe17cfad86cc5b70a0697ca8e6080eee6be44d1cb8ae24a82a594c1f89a663",
+      "bytes": 428723,
+      "sha256": "57f685b0ff1cf99201e6bfdef869104dd38109fcc852c6ca08691129bb837c9f",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/cn_domain.srs"
     },
@@ -378,8 +378,8 @@
       "output_file": "crypto_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-cryptocurrency.json",
       "source_json": "source-json/crypto_domain.json",
-      "bytes": 2163,
-      "sha256": "ba1420333dbea6547e72edd58fa6630ea0cb3e3426abc84cf87ab946693064a4",
+      "bytes": 2159,
+      "sha256": "dbae8e6b92764a0faca91567d059c2c0b804dae84427028ff74b4f828f22a86b",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/crypto_domain.srs"
     },
@@ -508,8 +508,8 @@
       "output_file": "geolocation-not-cn.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.json",
       "source_json": "source-json/geolocation-not-cn.json",
-      "bytes": 163461,
-      "sha256": "1129eef8a1dac265fce3885fea256e6e75f9df441ea5510c4a606a2525b563bc",
+      "bytes": 163480,
+      "sha256": "fbfe74963dbe1e9caf49ce6843761614f8dc55e465bf9955aa4d9b1c7df70018",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/geolocation-not-cn.srs"
     },
@@ -558,8 +558,8 @@
       "output_file": "google_domain.srs",
       "source_url": "https://raw.githubusercontent.com/Lanlan13-14/Rules/refs/heads/main/rules/Domain/google.yaml",
       "source_json": "source-json/google_domain.json",
-      "bytes": 8111,
-      "sha256": "5c7bfad8adc6aa59305dc2647088f746b8529659ab44f9b3a9c2f78bedb21d95",
+      "bytes": 7106,
+      "sha256": "8aa001eb7cd1e2265f1ca132f645636680d473af2181eb81299127a6ede4aa86",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/google_domain.srs"
     },
