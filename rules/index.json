@@ -1,7 +1,7 @@
 {
   "version": 1,
   "count": 99,
-  "generated_at_utc": "2026-12-25T11:30:41Z",
+  "generated_at_utc": "2026-12-26T10:58:26Z",
   "rules": [
     {
       "name": "115_domain",
@@ -508,8 +508,8 @@
       "output_file": "geolocation-not-cn.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.json",
       "source_json": "source-json/geolocation-not-cn.json",
-      "bytes": 163480,
-      "sha256": "fbfe74963dbe1e9caf49ce6843761614f8dc55e465bf9955aa4d9b1c7df70018",
+      "bytes": 163509,
+      "sha256": "491a328be83f1f55ece30b9058f36067883442fa6343a7b7d2e60db15bd8b69f",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/geolocation-not-cn.srs"
     },
@@ -518,8 +518,8 @@
       "output_file": "gfw_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/gfw.json",
       "source_json": "source-json/gfw_domain.json",
-      "bytes": 28981,
-      "sha256": "91172d66941f57c32c9ac766a76bdcca6bcca61e6418fc5e03ec824af693d05b",
+      "bytes": 28995,
+      "sha256": "4745c3869c02201ab58806593250f67113e5110791afa270cb99284231080167",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/gfw_domain.srs"
     },
@@ -558,8 +558,8 @@
       "output_file": "google_domain.srs",
       "source_url": "https://raw.githubusercontent.com/Lanlan13-14/Rules/refs/heads/main/rules/Domain/google.yaml",
       "source_json": "source-json/google_domain.json",
-      "bytes": 7106,
-      "sha256": "8aa001eb7cd1e2265f1ca132f645636680d473af2181eb81299127a6ede4aa86",
+      "bytes": 7091,
+      "sha256": "cb7b173826be2d20046b33a8bbc0427e84d41d60427c537fbd59c48f0417e260",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/google_domain.srs"
     },
