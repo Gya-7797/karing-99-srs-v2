@@ -455,8 +455,8 @@
       "output_file": "geolocation-not-cn.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.json",
       "source_json": "source-json/geolocation-not-cn.json",
-      "bytes": 163509,
-      "sha256": "491a328be83f1f55ece30b9058f36067883442fa6343a7b7d2e60db15bd8b69f",
+      "bytes": 163691,
+      "sha256": "58d1fc32713e467fd75cbb8deab8fd612ae2eff4a78bc355f5ccd9cce3f85c44",
       "warnings": []
     },
     {
@@ -464,8 +464,8 @@
       "output_file": "gfw_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/gfw.json",
       "source_json": "source-json/gfw_domain.json",
-      "bytes": 28995,
-      "sha256": "4745c3869c02201ab58806593250f67113e5110791afa270cb99284231080167",
+      "bytes": 29254,
+      "sha256": "da7bd816cb1c8c6ff255cec136bdc4485d885180a2d2b4b52ab2edb4a99a979f",
       "warnings": []
     },
     {
