@@ -176,8 +176,8 @@
       "output_file": "ai-not-cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-!cn.json",
       "source_json": "source-json/ai-not-cn_domain.json",
-      "bytes": 2465,
-      "sha256": "034b49e83e891cf87c5e39c049719530af28b95e094591e93571b3a7aaf5d6ed",
+      "bytes": 2473,
+      "sha256": "3660f01854ab9ae3eb9e62a0b4512cfac3198c51f84dc6c6fad86b5f8e0f4ebe",
       "warnings": []
     },
     {
@@ -185,8 +185,8 @@
       "output_file": "ai_cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-cn.json",
       "source_json": "source-json/ai_cn_domain.json",
-      "bytes": 1174,
-      "sha256": "5626108b96a1a9e164ad79a2bc201c13efe8af137f05f59664293f280add9f71",
+      "bytes": 1232,
+      "sha256": "6da692699155c232e4cb3fcae1796385fdda9ac955329f2019722318944cbdf0",
       "warnings": []
     },
     {
@@ -203,8 +203,8 @@
       "output_file": "alibaba_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/alibaba.json",
       "source_json": "source-json/alibaba_domain.json",
-      "bytes": 3376,
-      "sha256": "619d296e5b7cc81762e2afc1df58a841ed22152157a0825a5e50fff69000a6b1",
+      "bytes": 3380,
+      "sha256": "b848c403d28dd1fa98955c1f9c37e69f0cacb8af933ccd1ba5ea9a1e50636f3e",
       "warnings": []
     },
     {
@@ -212,8 +212,8 @@
       "output_file": "aliyun_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/aliyun.json",
       "source_json": "source-json/aliyun_domain.json",
-      "bytes": 815,
-      "sha256": "65f7591203ce927fba8085c4ed916f53340f4ad1df8c6ebfa8c2e9a507b589e2",
+      "bytes": 833,
+      "sha256": "de3f021e2188f2b47267340fc5e09c265b2762952ab23f666a4ce653643b771c",
       "warnings": []
     },
     {
@@ -320,8 +320,8 @@
       "output_file": "cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/cn.json",
       "source_json": "source-json/cn_domain.json",
-      "bytes": 428723,
-      "sha256": "57f685b0ff1cf99201e6bfdef869104dd38109fcc852c6ca08691129bb837c9f",
+      "bytes": 428710,
+      "sha256": "0476642a1b7623aa46535fabab4b275c7d6c1136c7584792d57660c102ba8732",
       "warnings": []
     },
     {
@@ -338,8 +338,8 @@
       "output_file": "crypto_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-cryptocurrency.json",
       "source_json": "source-json/crypto_domain.json",
-      "bytes": 2159,
-      "sha256": "dbae8e6b92764a0faca91567d059c2c0b804dae84427028ff74b4f828f22a86b",
+      "bytes": 2167,
+      "sha256": "c8ba3f7375bcd605471a9c6244649847dd0e774799bab6548b44225140b2f51b",
       "warnings": []
     },
     {
@@ -455,8 +455,8 @@
       "output_file": "geolocation-not-cn.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.json",
       "source_json": "source-json/geolocation-not-cn.json",
-      "bytes": 163772,
-      "sha256": "83439679820a11fb5c9408c6f6a380f8adf568c453eb543bc471b0efc869d0f4",
+      "bytes": 163853,
+      "sha256": "f14fc8ebf9f958118aa5ca3c9bf9277f9cf176d83f1c43b26b96178e9f08537c",
       "warnings": []
     },
     {
@@ -500,8 +500,8 @@
       "output_file": "google_domain.srs",
       "source_url": "https://raw.githubusercontent.com/Lanlan13-14/Rules/refs/heads/main/rules/Domain/google.yaml",
       "source_json": "source-json/google_domain.json",
-      "bytes": 7091,
-      "sha256": "cb7b173826be2d20046b33a8bbc0427e84d41d60427c537fbd59c48f0417e260",
+      "bytes": 7187,
+      "sha256": "2a4ee09166a333a3efcee8c9644549802a2495191382c8619c53a2b582a6ab9a",
       "warnings": []
     },
     {
@@ -518,8 +518,8 @@
       "output_file": "hbo_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/hbo.json",
       "source_json": "source-json/hbo_domain.json",
-      "bytes": 620,
-      "sha256": "65d98f105afdfcef0aa2c22acfa08ab3a47e6fd9b4bc23e1ad93f261527f9ff6",
+      "bytes": 644,
+      "sha256": "6b28b4c1dc2ad2787b0e06d446ee19a862345fd83036340858e56a9beb6fb8c1",
       "warnings": []
     },
     {
@@ -563,8 +563,8 @@
       "output_file": "media-not-cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-social-media-!cn.json",
       "source_json": "source-json/media-not-cn_domain.json",
-      "bytes": 4971,
-      "sha256": "04048e34ddc1bdfc0bf03fe127250b9690b181a30b8918fce09577fb7d3f9a73",
+      "bytes": 4976,
+      "sha256": "04868af5f12bac8ec9632c3a22eb513a89cca459905d7ee45cd530d91c885781",
       "warnings": []
     },
     {
@@ -590,8 +590,8 @@
       "output_file": "microsoft_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/microsoft.json",
       "source_json": "source-json/microsoft_domain.json",
-      "bytes": 6662,
-      "sha256": "517b66f3d18b6d5ed6a328759ef3a3b0855d22886f5d8f87eab1bd86c6e371cb",
+      "bytes": 6686,
+      "sha256": "fd42c22faf58b9ecb29f94bea074aabab0446540bd483c1237b41a5e92e17236",
       "warnings": []
     },
     {
@@ -824,8 +824,8 @@
       "output_file": "tiktok_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/tiktok.json",
       "source_json": "source-json/tiktok_domain.json",
-      "bytes": 500,
-      "sha256": "165ee410180ac00037ba6aad8f1c969289af76d1ddff7e2a6629502d3424f66a",
+      "bytes": 536,
+      "sha256": "1e85b109d2a4365890eab429e667855e0ba69600605616f05724fd1eb5ae2ed9",
       "warnings": []
     },
     {
