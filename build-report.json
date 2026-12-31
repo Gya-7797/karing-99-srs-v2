@@ -41,8 +41,8 @@
       "output_file": "blizzard_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/blizzard.json",
       "source_json": "source-json/blizzard_domain.json",
-      "bytes": 349,
-      "sha256": "c31857859583c3c509e063e242a8230bdc70c6d1c04d9c739369bdca8600ef80",
+      "bytes": 359,
+      "sha256": "5e8783bf61dabde9c0f5ebf640735658546ddb22b3552396aeb35e96102b93ce",
       "warnings": []
     },
     {
@@ -176,8 +176,8 @@
       "output_file": "ai-not-cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-!cn.json",
       "source_json": "source-json/ai-not-cn_domain.json",
-      "bytes": 2473,
-      "sha256": "3660f01854ab9ae3eb9e62a0b4512cfac3198c51f84dc6c6fad86b5f8e0f4ebe",
+      "bytes": 2469,
+      "sha256": "bd582a95ba71e06eb84b898b1774453c4eb1d9fc1c4144cb54d4395ab7936eef",
       "warnings": []
     },
     {
@@ -203,8 +203,8 @@
       "output_file": "alibaba_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/alibaba.json",
       "source_json": "source-json/alibaba_domain.json",
-      "bytes": 3380,
-      "sha256": "b848c403d28dd1fa98955c1f9c37e69f0cacb8af933ccd1ba5ea9a1e50636f3e",
+      "bytes": 3396,
+      "sha256": "8525a5ba86d2d428d80e933350bde681d795c5470ff405133c3a03e7fdcdda2f",
       "warnings": []
     },
     {
@@ -329,8 +329,8 @@
       "output_file": "cn_ip.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geoip/cn.json",
       "source_json": "source-json/cn_ip.json",
-      "bytes": 20088,
-      "sha256": "19005e71e1463e0d5c64053149e8f27297490680ed804ca37ca69122f5723900",
+      "bytes": 20036,
+      "sha256": "3907f1075ccab51073979a8d6d3d3d24e2ac6849be1bd39e33e0c5353ce78f1d",
       "warnings": []
     },
     {
@@ -419,8 +419,8 @@
       "output_file": "facebook_ip.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geoip/facebook.json",
       "source_json": "source-json/facebook_ip.json",
-      "bytes": 532,
-      "sha256": "6181f5c70d50b7132987f4c8719b27419210ce73bf7f1286197f200b0eabc1e9",
+      "bytes": 530,
+      "sha256": "616ef3410431222f13b8317c29b4353394c9214f3892e296253b3fb2bdf74ada",
       "warnings": []
     },
     {
@@ -455,8 +455,8 @@
       "output_file": "geolocation-not-cn.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.json",
       "source_json": "source-json/geolocation-not-cn.json",
-      "bytes": 163853,
-      "sha256": "f14fc8ebf9f958118aa5ca3c9bf9277f9cf176d83f1c43b26b96178e9f08537c",
+      "bytes": 163934,
+      "sha256": "a97f9c4a0013e9e96d8c9f80bbbef6cb9166722f4f7e78eac79f587e353b6589",
       "warnings": []
     },
     {
@@ -500,8 +500,8 @@
       "output_file": "google_domain.srs",
       "source_url": "https://raw.githubusercontent.com/Lanlan13-14/Rules/refs/heads/main/rules/Domain/google.yaml",
       "source_json": "source-json/google_domain.json",
-      "bytes": 7187,
-      "sha256": "2a4ee09166a333a3efcee8c9644549802a2495191382c8619c53a2b582a6ab9a",
+      "bytes": 7221,
+      "sha256": "1aaeda66e4d306bedd2edb6c4f86a9a8b01fe5a849e62eaaadad23a1fb9b3e45",
       "warnings": []
     },
     {
@@ -509,8 +509,8 @@
       "output_file": "google_ip.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geoip/google.json",
       "source_json": "source-json/google_ip.json",
-      "bytes": 7656,
-      "sha256": "b250c8a3d1f2c35df96b14551777de3b3dfe5c28bb46a87ee5d3b1d78d9a4fd2",
+      "bytes": 7668,
+      "sha256": "97911c78423c17990679aea0a4deb01a5abdeb3221bb0d3969d8c7adae46c2fb",
       "warnings": []
     },
     {
@@ -644,8 +644,8 @@
       "output_file": "porn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-porn.json",
       "source_json": "source-json/porn_domain.json",
-      "bytes": 43413,
-      "sha256": "b5c37672575451d2fe3c654dddab2706f7bc600735c584a980ef7e852f70b4a3",
+      "bytes": 43414,
+      "sha256": "0422181b394c80c7862a947acf9850f5765f143b286a2ebab54ca979e191cf15",
       "warnings": []
     },
     {
