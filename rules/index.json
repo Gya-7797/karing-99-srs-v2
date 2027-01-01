@@ -1,7 +1,7 @@
 {
   "version": 1,
   "count": 99,
-  "generated_at_utc": "2026-12-31T12:18:59Z",
+  "generated_at_utc": "2027-01-01T12:48:00Z",
   "rules": [
     {
       "name": "115_domain",
@@ -318,8 +318,8 @@
       "output_file": "bank_cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-bank-cn.json",
       "source_json": "source-json/bank_cn_domain.json",
-      "bytes": 1024,
-      "sha256": "5cfb17f5a761740106c6e04071b638f015612bda10dc011d713a56ee8d5ec068",
+      "bytes": 1049,
+      "sha256": "f6cc9f2bd2a8378a1336e1f13609dff3a9752c6b7e8a311db6974401bf27a453",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/bank_cn_domain.srs"
     },
@@ -358,8 +358,8 @@
       "output_file": "cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/cn.json",
       "source_json": "source-json/cn_domain.json",
-      "bytes": 428710,
-      "sha256": "0476642a1b7623aa46535fabab4b275c7d6c1136c7584792d57660c102ba8732",
+      "bytes": 428911,
+      "sha256": "c5d012bd8624d8c2557049fa444e169a1d06aca09b4b743e3ecaf7ad55772d1a",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/cn_domain.srs"
     },
@@ -558,8 +558,8 @@
       "output_file": "google_domain.srs",
       "source_url": "https://raw.githubusercontent.com/Lanlan13-14/Rules/refs/heads/main/rules/Domain/google.yaml",
       "source_json": "source-json/google_domain.json",
-      "bytes": 7221,
-      "sha256": "1aaeda66e4d306bedd2edb6c4f86a9a8b01fe5a849e62eaaadad23a1fb9b3e45",
+      "bytes": 7204,
+      "sha256": "5334c94da0207981fc7d6227c9839ffd3e039b0043f0347a83cb7d22d0bae526",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/google_domain.srs"
     },
@@ -638,8 +638,8 @@
       "output_file": "media_cn_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-media-cn.json",
       "source_json": "source-json/media_cn_domain.json",
-      "bytes": 2901,
-      "sha256": "1835b03d8080c1554c53500afce344eec01be08ab0b9bfe390b8c938cc0e3bd8",
+      "bytes": 3006,
+      "sha256": "4950844717bc6cf0d99638b5240202d3d9b3583d6b1dc5649e09afcacc75730d",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/media_cn_domain.srs"
     },
@@ -978,8 +978,8 @@
       "output_file": "xiaomi_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/xiaomi.json",
       "source_json": "source-json/xiaomi_domain.json",
-      "bytes": 641,
-      "sha256": "76f66a0f63ad8b8c945315601bc37588fc466af4f646b4599d3b091bcd109489",
+      "bytes": 652,
+      "sha256": "1f91dea5a266b08258e86a91ddd737207446a93cc9b15c732a3c9ec90ca0106c",
       "warnings": [],
       "url": "https://raw.githubusercontent.com/Gya-7797/karing-99-srs-v2/main/rules/xiaomi_domain.srs"
     },
