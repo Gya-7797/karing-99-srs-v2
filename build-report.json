@@ -707,8 +707,8 @@
       "output_file": "public-tracker_domain.srs",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-public-tracker.json",
       "source_json": "source-json/public-tracker_domain.json",
-      "bytes": 3027,
-      "sha256": "f717d7e032d325539fff2e6bafbc3a145900d4281735300f591b17f565ba27d7",
+      "bytes": 3037,
+      "sha256": "303f24a8a4a5bbfcd27cab058cb32ad25fcd9fce5dd9a17a0fbba9372f0d81d4",
       "warnings": []
     },
     {
